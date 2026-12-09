@@ -1,11 +1,31 @@
 # openwrt-ham packages
 
 The package repository for [openwrt-ham](https://github.com/openwrt-ham/openwrt-ham):
-amateur radio software for OpenWrt. See its
-[installation instructions](https://github.com/openwrt-ham/openwrt-ham#installation)
-for how to add this repository to an OpenWrt device.
+amateur radio software for OpenWrt.
 
-- `packages/openwrt-ham.pem`: the public key the package indexes are signed
-  with
-- `packages/<release>/<arch>/`: the packages for an OpenWrt release and
-  package architecture, e.g. `packages/25.12/x86_64/`
+## Installation
+
+Binary packages are provided for OpenWrt 25.12 on:
+
+- `x86_64`: desktop PCs, NUCs and other x86 computers
+- `aarch64`: single-board computers like the Raspberry Pi
+
+Run these commands on the OpenWrt device.
+
+Add the key the repository is signed with:
+
+```sh
+wget -O /etc/apk/keys/openwrt-ham.pem https://openwrt-ham.github.io/packages/openwrt-ham.pem
+```
+
+Add the repository for the device's release and architecture:
+
+```sh
+. /etc/openwrt_release
+echo "https://openwrt-ham.github.io/packages/${DISTRIB_RELEASE%.*}/$DISTRIB_ARCH/packages.adb" \
+  > /etc/apk/repositories.d/openwrt-ham.list
+apk update
+```
+
+Then install packages with `apk add`. Updates come with the normal
+`apk upgrade`.
