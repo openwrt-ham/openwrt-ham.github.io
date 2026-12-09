@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "architecture": "x86_64",
+  "packages": {
+    "libgsm": "1.0.24-r1",
+    "libpopt": "1.19-r1",
+    "libsigcxx": "2.12.1-r1",
+    "luci-app-sa818": "0.1.0-r1",
+    "luci-app-svxlink": "26.05.2-r1",
+    "sa818": "0.1.0-r1",
+    "sa818-uci": "0.1.0-r1",
+    "svxlink": "26.05.2-r1",
+    "svxlink-uci": "26.05.2-r1",
+    "vardefm": "0.3.3-r1"
+  }
+}
