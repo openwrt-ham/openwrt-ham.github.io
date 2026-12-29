@@ -1,6 +1,6 @@
 # openwrt-ham packages
 
-The package repository for [openwrt-ham](https://github.com/openwrt-ham/openwrt-ham):
+The package repository for [openwrt-ham](https://github.com/openwrt-ham/packages):
 amateur radio software for OpenWrt.
 
 ## Installation
