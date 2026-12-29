@@ -23,7 +23,7 @@ Known to work with:
 
 ## Installation
 
-With the [package repository](../../README.md#installation) added:
+With the [package repository](../../README.md#setup) added:
 
 ```sh
 apk add luci-app-svxlink
@@ -33,19 +33,25 @@ This installs `svxlink-uci` and `svxlink` too.
 
 ## Getting started
 
-Open *Services → SvxLink* in LuCI.
+Open *Services → SvxLink* in LuCI. SvxLink doesn't start until *Enabled* is
+set in the *General* tab.
 
 - In *managed* mode the configuration is made in LuCI and stored in
   `/etc/config/svxlink`. In *manual* mode SvxLink uses
   `/etc/svxlink/svxlink.conf` as it is.
+  Add that file to `/etc/sysupgrade.conf` to keep it when OpenWrt is
+  upgraded.
 - *Detected hardware* shows the sound cards, HID devices and serial ports
   SvxLink can use.
-- *Sounds* downloads and installs the voice prompts.
+- *Sounds* downloads and installs the English (`en_US`) voice prompts.
 
 On the command line:
 
 ```sh
-/etc/init.d/svxlink enable
-/etc/init.d/svxlink start
+svxlink-sysinfo                     # show the detected hardware
+svxlink-install-sounds              # install the voice prompts
+uci set svxlink.general.enabled=1
+uci commit svxlink
+/etc/init.d/svxlink restart
 logread -e svxlink
 ```

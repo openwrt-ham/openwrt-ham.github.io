@@ -17,7 +17,7 @@ connected through a USB serial adapter.
 
 ## Installation
 
-With the [package repository](../../README.md#installation) added:
+With the [package repository](../../README.md#setup) added:
 
 ```sh
 apk add luci-app-sa818

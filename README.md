@@ -9,15 +9,17 @@ amateur radio software for OpenWrt.
   services, EchoLink and SvxReflector links.
 - **[SA818](docs/sa818/README.md):** configuration of SA818 and SA818S
   radio modules.
-- **[VardeFM](docs/vardefm/README.md):** a VARA FM compatible data
-  modem for Winlink and BBS programs.
+- **[VardeFM](docs/vardefm/README.md):** a data modem for FM radios, for
+  Winlink and BBS programs.
 
-## Installation
+## Setup
 
 Binary packages are provided for OpenWrt 25.12 on:
 
 - `x86_64`: desktop PCs, NUCs and other x86 computers
-- `aarch64`: single-board computers like the Raspberry Pi
+- `aarch64_cortex-a53`: Raspberry Pi 3
+- `aarch64_cortex-a72`: Raspberry Pi 4
+- `aarch64_cortex-a76`: Raspberry Pi 5
 
 Run these commands on the OpenWrt device.
 
@@ -38,3 +40,7 @@ apk update
 
 Then install packages with `apk add`. Updates come with the normal
 `apk upgrade`.
+
+Upgrading OpenWrt itself with a new image keeps the configuration, but not
+the repository, its key or the installed packages. Repeat the setup and
+install the packages again afterwards.
