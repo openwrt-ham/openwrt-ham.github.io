@@ -3,6 +3,15 @@
 The package repository for [openwrt-ham](https://github.com/openwrt-ham/packages):
 amateur radio software for OpenWrt.
 
+## Packages
+
+- **[SvxLink](docs/svxlink/README.md):** repeater and simplex voice
+  services, EchoLink and SvxReflector links.
+- **[SA818](docs/sa818/README.md):** configuration of SA818 and SA818S
+  radio modules.
+- **[VardeFM](docs/vardefm/README.md):** a VARA FM compatible data
+  modem for Winlink and BBS programs.
+
 ## Installation
 
 Binary packages are provided for OpenWrt 25.12 on:
