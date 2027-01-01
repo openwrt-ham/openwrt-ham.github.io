@@ -13,10 +13,13 @@ tinkerable via the web UI.
 
 ## Applications
 
-- **[SvxLink](docs/svxlink/README.md):** repeater and simplex voice
-  services, EchoLink and SvxReflector links.
+- **[Hamlib](https://hamlib.github.io/):** control of radios over the network
+  with `rigctld`. Hamlib itself is packaged by OpenWrt; this project adds the
+  LuCI front-end.
 - **[SA818](docs/sa818/README.md):** configuration of SA818 and SA818S
   radio modules.
+- **[SvxLink](docs/svxlink/README.md):** repeater and simplex voice
+  services, EchoLink and SvxReflector links.
 - **[VardeFM](docs/vardefm/README.md):** a data modem for FM radios, for
   Winlink and BBS programs.
 
